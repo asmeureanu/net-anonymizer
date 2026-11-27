@@ -1,0 +1,53 @@
+SKILL.md
+  s_b792145f6ad838::t_fa590a0650e957 1-95
+log_anonymizer/extractor.py
+  s_b792145f6ad838::t_319465409b6908 1-30,35,37-114
+  s_b792145f6ad838::t_345e9c7489b752 31-34,36
+log_anonymizer/__init__.py
+  s_b792145f6ad838::t_fc7266aaa26c7b 1-3
+.gitignore
+  s_b792145f6ad838::t_ba3bd282603ea6 1-12
+log_anonymizer/anonymizer.py
+  s_b792145f6ad838::t_01a1c517a7f791 1-92
+README.md
+  s_b792145f6ad838::t_c8192476641051 1-169
+log_anonymizer/__main__.py
+  s_b792145f6ad838::t_d5faca5417cdde 1-6
+pyproject.toml
+  s_b792145f6ad838::t_5144137c6a8fa7 1-24
+tests/test_anonymizer.py
+  s_b792145f6ad838::t_e036f663bc9b92 86-87
+  s_b792145f6ad838::t_40343ae0201802 1-85
+tests/test_extractor.py
+  s_b792145f6ad838::t_79564f2cf6ee29 1-67
+log_anonymizer/cli.py
+  s_b792145f6ad838::t_331a1406425d48 1-107
+log_anonymizer/mapping.py
+  s_b792145f6ad838::t_d409000a8800dc 1-179
+requirements.txt
+  s_b792145f6ad838::t_7d3195e1cec51d 1
+tests/test_mapping.py
+  s_b792145f6ad838::t_4737b9a7f29051 1-86
+requirements-dev.txt
+  s_b792145f6ad838::t_628b0f9cf10ec6 1-2
+tests/test_cli.py
+  s_b792145f6ad838::t_014f9f7df11521 1-58
+tests/fixtures/sample.log
+  s_b792145f6ad838::t_79174a47e98473 1-3
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.24",
+  "base_commit_sha": "0676533434a6bc87f0cdcdcdc8b8f6d925d002e9",
+  "prompts": {},
+  "sessions": {
+    "s_b792145f6ad838": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "177e2fb8-a144-4677-98a2-4cf9bf471b8c",
+        "model": "claude-sonnet-5"
+      },
+      "human_author": "Alexandru Smeureanu <asmeureanu@paloaltonetworks.com>"
+    }
+  }
+}
