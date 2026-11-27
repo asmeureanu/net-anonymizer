@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+
+# Local run artifacts — do not ignore a real mapping.yaml you intend to keep
+# in version control; remove these lines if you commit your mapping file.
+/anon_output/
